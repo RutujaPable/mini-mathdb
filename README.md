@@ -1,3 +1,6 @@
+https://minimathdb.streamlit.app/
+
+
 # Mini MathDB: a math knowledge graph prototype
 
 A small, runnable prototype of the knowledge-graph direction of [MathDB](https://mathdb.com/): statements with a
