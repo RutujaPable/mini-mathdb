@@ -1,0 +1,1660 @@
+{
+  "entities": [
+    {
+      "name": "Riemann Hypothesis",
+      "category": "Conjecture",
+      "description": "Every non-trivial zero of the Riemann zeta function $\\zeta(s)$ has real part $\\tfrac12$.",
+      "status": "verified",
+      "tags": [
+        "number theory",
+        "Millennium Prize",
+        "analytic number theory"
+      ],
+      "credit": "Riemann, 1859. A Lean proof by Levent Alpöge was released on 20 Nov 2026 and certified by the Lean FRO and Mathlib Initiative on 21 Nov 2026. Human refereeing of the argument is not complete, so this is recorded as machine-verified, not as settled",
+      "data_source": "demo",
+      "source_title": "Curated demo set",
+      "lean": "complete",
+      "lean_note": "Mathlib's RiemannHypothesis statement; about 17 million lines; certified 21 Nov 2026 (Lean community blog)"
+    },
+    {
+      "name": "Generalized Riemann Hypothesis",
+      "category": "Conjecture",
+      "description": "For every Dirichlet $L$-function $L(s,\\chi)$, every non-trivial zero has real part $\\tfrac12$.",
+      "status": "reported",
+      "tags": [
+        "number theory",
+        "analytic number theory"
+      ],
+      "credit": "The Alpöge note (Nov 2026) also claims GRH for Dirichlet L-functions. The Lean community statement names only RH, so treat as reported",
+      "data_source": "demo",
+      "source_title": "Curated demo set"
+    },
+    {
+      "name": "Lindelöf Hypothesis",
+      "category": "Conjecture",
+      "description": "For every $\\varepsilon>0$, $\\zeta\\!\\left(\\tfrac12+it\\right)=O\\!\\left(t^{\\varepsilon}\\right)$ as $t\\to\\infty$.",
+      "status": "open",
+      "tags": [
+        "number theory",
+        "analytic number theory"
+      ],
+      "credit": "Lindelöf, 1908. Follows from RH (classical)",
+      "data_source": "demo",
+      "source_title": "Curated demo set"
+    },
+    {
+      "name": "Mertens Conjecture",
+      "category": "Conjecture",
+      "description": "For every integer $n>1$, the Mertens function $M(n)=\\sum_{k\\le n}\\mu(k)$ satisfies $|M(n)|<\\sqrt{n}$.",
+      "status": "disproved",
+      "tags": [
+        "number theory",
+        "analytic number theory"
+      ],
+      "credit": "Disproved by Odlyzko and te Riele, 1985",
+      "data_source": "demo",
+      "source_title": "Curated demo set"
+    },
+    {
+      "name": "Prime Number Theorem",
+      "category": "Theorem",
+      "description": "The prime-counting function $\\pi(x)$ satisfies $\\pi(x)\\sim \\dfrac{x}{\\ln x}$ as $x\\to\\infty$.",
+      "status": "solved",
+      "tags": [
+        "number theory",
+        "primes"
+      ],
+      "credit": "Hadamard and de la Vallée Poussin, 1896",
+      "data_source": "demo",
+      "source_title": "Curated demo set",
+      "lean": "in progress",
+      "lean_note": "Lean 4 'PrimeNumberTheoremAnd' project, Kontorovich and Tao"
+    },
+    {
+      "name": "Goldbach's Conjecture",
+      "category": "Conjecture",
+      "description": "Every even integer $n>2$ is the sum of two primes.",
+      "status": "progress",
+      "tags": [
+        "number theory",
+        "primes",
+        "additive number theory"
+      ],
+      "credit": "Goldbach, 1742; Progress: Chen (1973) showed every sufficiently large even number is a prime plus a product of at most two primes",
+      "data_source": "demo",
+      "source_title": "Curated demo set"
+    },
+    {
+      "name": "Weak Goldbach Conjecture",
+      "category": "Theorem",
+      "description": "Every odd integer $n>5$ is the sum of three primes.",
+      "status": "solved",
+      "tags": [
+        "number theory",
+        "primes",
+        "additive number theory"
+      ],
+      "credit": "Helfgott, 2013",
+      "data_source": "demo",
+      "source_title": "Curated demo set"
+    },
+    {
+      "name": "Twin Prime Conjecture",
+      "category": "Conjecture",
+      "description": "There are infinitely many primes $p$ such that $p+2$ is also prime.",
+      "status": "progress",
+      "tags": [
+        "number theory",
+        "primes"
+      ],
+      "credit": "Progress: Zhang, Maynard and Tao (2013) proved infinitely many prime pairs with bounded gap",
+      "data_source": "demo",
+      "source_title": "Curated demo set"
+    },
+    {
+      "name": "Polignac's Conjecture",
+      "category": "Conjecture",
+      "description": "For every even integer $k\\ge 2$, there are infinitely many $n$ with $p_{n+1}-p_n=k$, where $p_n$ is the $n$-th prime.",
+      "status": "open",
+      "tags": [
+        "number theory",
+        "primes"
+      ],
+      "credit": "de Polignac, 1849",
+      "data_source": "demo",
+      "source_title": "Curated demo set"
+    },
+    {
+      "name": "Bounded Gaps Between Primes",
+      "category": "Theorem",
+      "description": "There is a constant $H$ such that $p_{n+1}-p_n\\le H$ for infinitely many $n$, where $p_n$ is the $n$-th prime.",
+      "status": "solved",
+      "tags": [
+        "number theory",
+        "primes",
+        "sieve methods"
+      ],
+      "credit": "Zhang, 2013; Maynard and Tao, 2013; Polymath8b gives H = 246",
+      "data_source": "demo",
+      "source_title": "Curated demo set"
+    },
+    {
+      "name": "Collatz Conjecture",
+      "category": "Conjecture",
+      "description": "Let $T(n)=n/2$ if $n$ is even and $T(n)=3n+1$ if $n$ is odd. For every positive integer $n$, repeatedly applying $T$ eventually reaches $1$.",
+      "status": "progress",
+      "tags": [
+        "number theory",
+        "dynamical systems",
+        "named problem"
+      ],
+      "credit": "Collatz, 1937; Progress: Tao (2019) showed almost all orbits attain almost bounded values",
+      "data_source": "demo",
+      "source_title": "Curated demo set"
+    },
+    {
+      "name": "Fermat's Last Theorem",
+      "category": "Theorem",
+      "description": "For every integer $n>2$ there are no positive integers $a,b,c$ with $a^{n}+b^{n}=c^{n}$.",
+      "status": "solved",
+      "tags": [
+        "number theory",
+        "Diophantine equations",
+        "named problem"
+      ],
+      "credit": "Wiles, 1995 (with Taylor)",
+      "data_source": "demo",
+      "source_title": "Curated demo set",
+      "lean": "complete",
+      "lean_note": "Written by Claude in Lean 4 over 11 days, announced by Anthropic on 4 Sep 2026; verified by Lean's kernel, no assumptions beyond the standard axioms (per the announcement)"
+    },
+    {
+      "name": "Modularity Theorem",
+      "category": "Theorem",
+      "description": "Every elliptic curve over $\\mathbb{Q}$ is modular.",
+      "status": "solved",
+      "tags": [
+        "number theory",
+        "elliptic curves",
+        "modular forms"
+      ],
+      "credit": "Wiles; Breuil, Conrad, Diamond and Taylor, 2001",
+      "data_source": "demo",
+      "source_title": "Curated demo set"
+    },
+    {
+      "name": "abc Conjecture",
+      "category": "Conjecture",
+      "description": "For every $\\varepsilon>0$ there are only finitely many coprime positive integers $a,b,c$ with $a+b=c$ and $c>\\operatorname{rad}(abc)^{1+\\varepsilon}$.",
+      "status": "open",
+      "tags": [
+        "number theory",
+        "Diophantine equations",
+        "claimed proof disputed"
+      ],
+      "credit": "Masser and Oesterlé, 1985; a claimed proof by Mochizuki (2012) is not widely accepted",
+      "data_source": "demo",
+      "source_title": "Curated demo set"
+    },
+    {
+      "name": "Poincaré Conjecture",
+      "category": "Theorem",
+      "description": "Every simply connected, closed 3-manifold is homeomorphic to the 3-sphere $S^3$.",
+      "status": "solved",
+      "tags": [
+        "topology",
+        "Millennium Prize",
+        "3-manifolds"
+      ],
+      "credit": "Perelman, 2002–2003",
+      "data_source": "demo",
+      "source_title": "Curated demo set"
+    },
+    {
+      "name": "Geometrization Theorem",
+      "category": "Theorem",
+      "description": "Every closed orientable 3-manifold can be cut along spheres and tori into pieces that each carry one of eight model geometries.",
+      "status": "solved",
+      "tags": [
+        "topology",
+        "3-manifolds"
+      ],
+      "credit": "Conjectured by Thurston; proved by Perelman",
+      "data_source": "demo",
+      "source_title": "Curated demo set"
+    },
+    {
+      "name": "Four Color Theorem",
+      "category": "Theorem",
+      "description": "Every planar graph can be properly colored with at most four colors.",
+      "status": "solved",
+      "tags": [
+        "graph theory",
+        "combinatorics",
+        "computer-assisted proof"
+      ],
+      "credit": "Appel and Haken, 1976",
+      "data_source": "demo",
+      "source_title": "Curated demo set"
+    },
+    {
+      "name": "P versus NP",
+      "category": "Conjecture",
+      "description": "Can every decision problem whose solutions can be verified in polynomial time also be solved in polynomial time? That is, is $\\mathrm{P}=\\mathrm{NP}$?",
+      "status": "open",
+      "tags": [
+        "complexity theory",
+        "Millennium Prize"
+      ],
+      "credit": "Cook, 1971; Levin, 1973",
+      "data_source": "demo",
+      "source_title": "Curated demo set"
+    },
+    {
+      "name": "Navier–Stokes Existence and Smoothness",
+      "category": "Conjecture",
+      "description": "In $\\mathbb{R}^3$, smooth initial data with finite energy give smooth, globally defined solutions of the Navier–Stokes equations, or a counterexample exists.",
+      "status": "open",
+      "tags": [
+        "PDE",
+        "Millennium Prize",
+        "fluid dynamics"
+      ],
+      "credit": "",
+      "data_source": "demo",
+      "source_title": "Curated demo set"
+    },
+    {
+      "name": "Birch and Swinnerton-Dyer Conjecture",
+      "category": "Conjecture",
+      "description": "The rank of an elliptic curve $E/\\mathbb{Q}$ equals the order of vanishing of its $L$-function $L(E,s)$ at $s=1$.",
+      "status": "open",
+      "tags": [
+        "number theory",
+        "elliptic curves",
+        "Millennium Prize"
+      ],
+      "credit": "Birch and Swinnerton-Dyer, 1960s",
+      "data_source": "demo",
+      "source_title": "Curated demo set"
+    },
+    {
+      "name": "Hodge Conjecture",
+      "category": "Conjecture",
+      "description": "On a smooth complex projective variety, every Hodge class is a rational linear combination of classes of algebraic cycles.",
+      "status": "open",
+      "tags": [
+        "algebraic geometry",
+        "Millennium Prize"
+      ],
+      "credit": "Hodge, 1950",
+      "data_source": "demo",
+      "source_title": "Curated demo set"
+    },
+    {
+      "name": "Yang–Mills Existence and Mass Gap",
+      "category": "Conjecture",
+      "description": "Quantum Yang–Mills theory exists on $\\mathbb{R}^4$ for any compact simple gauge group $G$ and has a positive mass gap.",
+      "status": "open",
+      "tags": [
+        "mathematical physics",
+        "Millennium Prize"
+      ],
+      "credit": "",
+      "data_source": "demo",
+      "source_title": "Curated demo set"
+    },
+    {
+      "name": "Density Hypothesis",
+      "category": "Conjecture",
+      "description": "Let $N(\\sigma,T)$ count the zeros $\\rho$ of $\\zeta(s)$ with $\\mathrm{Re}\\,\\rho\\ge\\sigma$ and $|\\mathrm{Im}\\,\\rho|\\le T$. Then $N(\\sigma,T)\\le T^{2(1-\\sigma)+o(1)}$ for $\\tfrac12\\le\\sigma\\le1$.",
+      "status": "progress",
+      "tags": [
+        "number theory",
+        "analytic number theory",
+        "zero density"
+      ],
+      "credit": "Progress: the best known exponent is 30/13 (Guth–Maynard), improving Huxley's 12/5 from 1972",
+      "data_source": "demo",
+      "source_title": "Recent papers (2024–2026), summarised from arXiv abstracts",
+      "origin": "recent"
+    },
+    {
+      "name": "Guth–Maynard Zero-Density Estimate",
+      "category": "Theorem",
+      "description": "$N(\\sigma,T)\\le T^{30(1-\\sigma)/13+o(1)}$, which also gives asymptotics for primes in short intervals of length $x^{17/30+o(1)}$.",
+      "status": "solved",
+      "tags": [
+        "number theory",
+        "analytic number theory",
+        "zero density"
+      ],
+      "credit": "Guth and Maynard, Annals of Mathematics 203 (2026)",
+      "data_source": "demo",
+      "source_title": "Recent papers (2024–2026), summarised from arXiv abstracts",
+      "origin": "recent"
+    },
+    {
+      "name": "Huxley Zero-Density Estimate",
+      "category": "Theorem",
+      "description": "$N(\\sigma,T)\\le T^{12(1-\\sigma)/5+o(1)}$.",
+      "status": "solved",
+      "tags": [
+        "number theory",
+        "analytic number theory",
+        "zero density"
+      ],
+      "credit": "Huxley, 1972",
+      "data_source": "demo",
+      "source_title": "Recent papers (2024–2026), summarised from arXiv abstracts",
+      "origin": "recent"
+    },
+    {
+      "name": "Dubner's Conjecture",
+      "category": "Conjecture",
+      "description": "Every even integer $n>4208$ is the sum of two twin-prime members, where a prime $t$ is a twin member if $t-2$ or $t+2$ is prime.",
+      "status": "open",
+      "tags": [
+        "number theory",
+        "primes",
+        "additive number theory"
+      ],
+      "credit": "Proposed by Dubner; discussed in Pandey (2026)",
+      "data_source": "demo",
+      "source_title": "Recent papers (2024–2026), summarised from arXiv abstracts",
+      "origin": "recent"
+    },
+    {
+      "name": "Prime-plus-Twin Conjecture",
+      "category": "Conjecture",
+      "description": "Every even integer $n\\ge 6$ is $n=p+t$ with $p$ prime and $t$ a twin-prime member.",
+      "status": "open",
+      "tags": [
+        "number theory",
+        "primes",
+        "additive number theory"
+      ],
+      "credit": "Pandey (2026); verified for all even n up to 10^14",
+      "data_source": "demo",
+      "source_title": "Recent papers (2024–2026), summarised from arXiv abstracts",
+      "origin": "recent"
+    },
+    {
+      "name": "Chen's Theorem",
+      "category": "Theorem",
+      "description": "Every sufficiently large even integer is the sum of a prime and a number with at most two prime factors.",
+      "status": "solved",
+      "tags": [
+        "number theory",
+        "primes",
+        "sieve methods"
+      ],
+      "credit": "Chen, 1973",
+      "data_source": "demo",
+      "source_title": "Recent papers (2024–2026), summarised from arXiv abstracts",
+      "origin": "recent"
+    },
+    {
+      "name": "Goldbach Proposition (1+1.9)",
+      "category": "Theorem",
+      "description": "Every sufficiently large even integer $N$ can be written $N=p+rq$ with $p,q$ prime and $r$ equal to $1$ or a prime with $r\\le q^{0.9}$.",
+      "status": "reported",
+      "tags": [
+        "number theory",
+        "primes",
+        "sieve methods"
+      ],
+      "credit": "Li and Liu (2026, preprint); lies between Chen's theorem and Goldbach",
+      "data_source": "demo",
+      "source_title": "Recent papers (2024–2026), summarised from arXiv abstracts",
+      "origin": "recent"
+    },
+    {
+      "name": "Two Chen Primes Theorem",
+      "category": "Theorem",
+      "description": "Almost all $n\\equiv 4\\pmod 6$ are the sum of two Chen primes (primes $p$ for which $p+2$ has at most two prime factors), with a power-saving exceptional set.",
+      "status": "reported",
+      "tags": [
+        "number theory",
+        "primes",
+        "sieve methods"
+      ],
+      "credit": "Grimmelt and Teräväinen (2025–2026, preprint)",
+      "data_source": "demo",
+      "source_title": "Recent papers (2024–2026), summarised from arXiv abstracts",
+      "origin": "recent"
+    },
+    {
+      "name": "Least Goldbach Number Bound",
+      "category": "Theorem",
+      "description": "For an odd prime $p$ and $\\gcd(p,k)=1$, the least sum $G(p,k)$ of two primes congruent to $k \\pmod p$ satisfies $G(p,k)\\ll_\\varepsilon p^{7/6+\\varepsilon}$.",
+      "status": "reported",
+      "tags": [
+        "number theory",
+        "primes",
+        "zero density"
+      ],
+      "credit": "Chen, Gupta and Li (2025, preprint)",
+      "data_source": "demo",
+      "source_title": "Recent papers (2024–2026), summarised from arXiv abstracts",
+      "origin": "recent"
+    },
+    {
+      "name": "Dirichlet L-function Zero-Density Estimate",
+      "category": "Theorem",
+      "description": "Summed over characters $\\chi \\bmod q$, the number of zeros of $L(s,\\chi)$ with $\\mathrm{Re}\\ge\\sigma$, $|\\mathrm{Im}|\\le T$ is at most $(qT)^{7(1-\\sigma)/3+\\varepsilon}$, improving Huxley's exponent $12/5$.",
+      "status": "reported",
+      "tags": [
+        "number theory",
+        "analytic number theory",
+        "zero density"
+      ],
+      "credit": "Chen, Gupta and Li (2025, preprint)",
+      "data_source": "demo",
+      "source_title": "Recent papers (2024–2026), summarised from arXiv abstracts",
+      "origin": "recent"
+    },
+    {
+      "name": "GL2 Zero-Density Estimate",
+      "category": "Theorem",
+      "description": "For cuspidal automorphic representations of $\\mathrm{GL}_2$ over $\\mathbb{Q}$, $N_\\pi(\\sigma,T)\\ll T^{\\frac52(1-\\sigma)+o(1)}$, improving the previous uniform exponent $8/3$.",
+      "status": "reported",
+      "tags": [
+        "number theory",
+        "analytic number theory",
+        "zero density"
+      ],
+      "credit": "Cossaboom (2026, preprint)",
+      "data_source": "demo",
+      "source_title": "Recent papers (2024–2026), summarised from arXiv abstracts",
+      "origin": "recent"
+    },
+    {
+      "name": "New large value estimates for Dirichlet polynomials",
+      "category": "Paper",
+      "description": "Proves new bounds for how often Dirichlet polynomials take large values. As a consequence it lowers the zero-density exponent for the Riemann zeta function to 30/13 and gives asymptotics for primes in short intervals of length x^(17/30).",
+      "status": "",
+      "tags": [
+        "number theory",
+        "analytic number theory",
+        "zero density"
+      ],
+      "credit": "",
+      "data_source": "demo",
+      "source_title": "Recent papers (2024–2026), summarised from arXiv abstracts",
+      "authors": "Larry Guth, James Maynard",
+      "date": "2024-05 (arXiv); Annals of Mathematics 203(2), 2026",
+      "url": "https://arxiv.org/abs/2405.20552",
+      "review": "peer reviewed (Annals of Mathematics)",
+      "origin": "recent"
+    },
+    {
+      "name": "Large Value Estimates for Dirichlet Polynomials with Characters and Zero Density of Dirichlet L-Functions",
+      "category": "Paper",
+      "description": "Adapts the Guth–Maynard method to Dirichlet polynomials twisted by characters, proving a zero-density exponent of 7/3 for Dirichlet L-functions. Applies it to a new bound on the least Goldbach number in an arithmetic progression.",
+      "status": "",
+      "tags": [
+        "number theory",
+        "analytic number theory",
+        "zero density",
+        "primes"
+      ],
+      "credit": "",
+      "data_source": "demo",
+      "source_title": "Recent papers (2024–2026), summarised from arXiv abstracts",
+      "authors": "Bin Chen, Vishal Gupta, Yung Chi Li",
+      "date": "2025-07 (arXiv:2507.08296)",
+      "url": "https://arxiv.org/abs/2507.08296",
+      "review": "preprint",
+      "origin": "recent"
+    },
+    {
+      "name": "Zero Density Estimates for GL2 Automorphic L-Functions",
+      "category": "Paper",
+      "description": "Extends the Guth–Maynard argument to Dirichlet polynomials whose coefficients satisfy a weaker moment bound, proving a zero-density exponent of 5/2 for GL2 L-functions, improving 8/3.",
+      "status": "",
+      "tags": [
+        "number theory",
+        "analytic number theory",
+        "zero density"
+      ],
+      "credit": "",
+      "data_source": "demo",
+      "source_title": "Recent papers (2024–2026), summarised from arXiv abstracts",
+      "authors": "Catherine H. Cossaboom",
+      "date": "2026-09 (arXiv:2609.27715)",
+      "url": "https://arxiv.org/abs/2609.27715",
+      "review": "preprint",
+      "origin": "recent"
+    },
+    {
+      "name": "Theorem (1+1.9) on the Goldbach Conjecture",
+      "category": "Paper",
+      "description": "Proves that every sufficiently large even N is p + rq with r at most q^0.9 (r is 1 or a prime), a statement between Chen's theorem and the binary Goldbach conjecture. Under the Elliott–Halberstam conjecture the exponent improves to 1.4.",
+      "status": "",
+      "tags": [
+        "number theory",
+        "primes",
+        "sieve methods"
+      ],
+      "credit": "",
+      "data_source": "demo",
+      "source_title": "Recent papers (2024–2026), summarised from arXiv abstracts",
+      "authors": "Jiamin Li, Jianya Liu",
+      "date": "2026-06 (arXiv:2606.05224, revised 2026-08)",
+      "url": "https://arxiv.org/abs/2606.05224",
+      "review": "preprint",
+      "origin": "recent"
+    },
+    {
+      "name": "The exceptional set in Goldbach's problem with two Chen primes",
+      "category": "Paper",
+      "description": "Shows that almost all n congruent to 4 mod 6 are a sum of two Chen primes, with a power-saving set of exceptions. The authors say this is optimal unless there is major progress on the binary Goldbach or twin prime conjectures.",
+      "status": "",
+      "tags": [
+        "number theory",
+        "primes",
+        "sieve methods"
+      ],
+      "credit": "",
+      "data_source": "demo",
+      "source_title": "Recent papers (2024–2026), summarised from arXiv abstracts",
+      "authors": "Lasse Grimmelt, Joni Teräväinen",
+      "date": "2025-08 (arXiv:2508.16400, revised 2026-07)",
+      "url": "https://arxiv.org/abs/2508.16400",
+      "review": "preprint",
+      "origin": "recent"
+    },
+    {
+      "name": "An intermediate conjecture between Goldbach and Dubner: every even number is the sum of a prime and a twin prime",
+      "category": "Paper",
+      "description": "Studies the statement that every even n >= 6 is a prime plus a twin-prime member. States that it implies both the Goldbach and twin prime conjectures and follows from Dubner's conjecture. Proves a conditional positive-density result, and verifies the statement for all even n up to 10^14.",
+      "status": "",
+      "tags": [
+        "number theory",
+        "primes",
+        "additive number theory"
+      ],
+      "credit": "",
+      "data_source": "demo",
+      "source_title": "Recent papers (2024–2026), summarised from arXiv abstracts",
+      "authors": "Tushar Pandey",
+      "date": "2026-08 (arXiv:2608.02381)",
+      "url": "https://arxiv.org/abs/2608.02381",
+      "review": "preprint",
+      "origin": "recent"
+    },
+    {
+      "name": "An improved algorithm for checking the Collatz conjecture for all n < 2^N",
+      "category": "Paper",
+      "description": "Describes an algorithm that verifies convergence for all n < 2^(N+1) in less than twice the time needed for all n < 2^N. A computational check; it does not prove the conjecture.",
+      "status": "",
+      "tags": [
+        "number theory",
+        "dynamical systems",
+        "computation"
+      ],
+      "credit": "",
+      "data_source": "demo",
+      "source_title": "Recent papers (2024–2026), summarised from arXiv abstracts",
+      "authors": "Vigleik Angeltveit",
+      "date": "2026-02 (arXiv:2602.10466)",
+      "url": "https://arxiv.org/abs/2602.10466",
+      "review": "preprint",
+      "origin": "recent"
+    },
+    {
+      "name": "On the formalization of IUT: a preliminary progress report",
+      "category": "Paper",
+      "description": "Progress report on translating inter-universal Teichmüller theory into Lean, including skeletal Lean code for the step from Theorem 3.11.5 to 3.12.",
+      "status": "",
+      "tags": [
+        "number theory",
+        "Diophantine equations",
+        "formalization"
+      ],
+      "credit": "",
+      "data_source": "demo",
+      "source_title": "Recent papers (2024–2026), summarised from arXiv abstracts",
+      "authors": "Shinichi Mochizuki",
+      "date": "2026-04",
+      "url": "https://www.kurims.kyoto-u.ac.jp/~motizuki/Formalization%20of%20IUT%20(2026-04).pdf",
+      "review": "report (not peer reviewed)",
+      "origin": "recent"
+    },
+    {
+      "name": "LANA Project Report, July 2026",
+      "category": "Paper",
+      "description": "Records the present extent of understanding of inter-universal Teichmüller theory, identifies the remaining point to be clarified, and sets a basis for further analysis and eventual formalization in Lean. It does not assert the validity of the theory.",
+      "status": "",
+      "tags": [
+        "number theory",
+        "Diophantine equations",
+        "formalization"
+      ],
+      "credit": "",
+      "data_source": "demo",
+      "source_title": "Recent papers (2024–2026), summarised from arXiv abstracts",
+      "authors": "LANA project",
+      "date": "2026-07",
+      "url": "https://ncatlab.org/nlab/files/LANAProject-Report-July2026.pdf",
+      "review": "report (not peer reviewed)",
+      "origin": "recent"
+    },
+    {
+      "name": "Lean proof of the Riemann Hypothesis (Alpöge, Nov 2026)",
+      "category": "Paper",
+      "description": "A Lean library of about 17 million lines that states and proves the Riemann Hypothesis. The Lean FRO and Mathlib Initiative certified the statement and the proof after the code was rebuilt and re-checked by several independent checkers. The community statement does not discuss a journal referee or the informal mathematics. The release note also claims the generalized hypothesis for Dirichlet L-functions.",
+      "status": "",
+      "tags": [
+        "number theory",
+        "analytic number theory",
+        "formalization"
+      ],
+      "credit": "",
+      "data_source": "demo",
+      "source_title": "Recent papers (2024–2026), summarised from public pages",
+      "authors": "Levent Alpöge (Lean library); certification by the Lean FRO and Mathlib Initiative",
+      "date": "2026-11-20 (release); 2026-11-21 (certification)",
+      "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+      "review": "machine-checked; human refereeing not complete",
+      "origin": "recent"
+    },
+    {
+      "name": "Formalizing Fermat's Last Theorem in Lean (Anthropic, Sep 2026)",
+      "category": "Paper",
+      "description": "Announces a complete Lean proof of Fermat's Last Theorem, written largely autonomously by Claude over 11 days, about 13 million lines. The announcement quotes Kevin Buzzard saying it proves the theorem with no assumptions beyond the axioms of mathematics.",
+      "status": "",
+      "tags": [
+        "number theory",
+        "Diophantine equations",
+        "formalization"
+      ],
+      "credit": "",
+      "data_source": "demo",
+      "source_title": "Recent papers (2024–2026), summarised from public pages",
+      "authors": "Anthropic (proof written by Claude)",
+      "date": "2026-09-04 (announcement)",
+      "url": "https://www.anthropic.com/news/formalizing-fermats-last-theorem",
+      "review": "machine-checked; announced by the developer",
+      "origin": "recent"
+    },
+    {
+      "name": "Acyclic",
+      "category": "Property",
+      "description": "",
+      "status": "",
+      "tags": [
+        "definition",
+        "extracted from MIT OCW 6.042J"
+      ],
+      "credit": "",
+      "source_title": "Mathematics for Computer Science (definitions, whole book)",
+      "data_source": "demo"
+    },
+    {
+      "name": "Antisymmetric",
+      "category": "Property",
+      "description": "",
+      "status": "",
+      "tags": [
+        "definition",
+        "extracted from MIT OCW 6.042J"
+      ],
+      "credit": "",
+      "source_title": "Mathematics for Computer Science (definitions, whole book)",
+      "data_source": "demo"
+    },
+    {
+      "name": "Binary Relation",
+      "category": "Concept",
+      "description": "",
+      "status": "",
+      "tags": [
+        "definition",
+        "extracted from MIT OCW 6.042J"
+      ],
+      "credit": "",
+      "source_title": "Mathematics for Computer Science (definitions, whole book)",
+      "data_source": "demo"
+    },
+    {
+      "name": "Connected",
+      "category": "Property",
+      "description": "A graph is connected when every pair of vertices are connected.",
+      "status": "",
+      "tags": [
+        "definition",
+        "extracted from MIT OCW 6.042J"
+      ],
+      "credit": "",
+      "source_title": "Mathematics for Computer Science (definitions, whole book)",
+      "data_source": "demo"
+    },
+    {
+      "name": "Directed Acyclic Graph",
+      "category": "Concept",
+      "description": "A directed acyclic graph (DAG) is a directed graph with no cycles.",
+      "status": "",
+      "tags": [
+        "definition",
+        "extracted from MIT OCW 6.042J"
+      ],
+      "credit": "",
+      "source_title": "Mathematics for Computer Science (definitions, whole book)",
+      "data_source": "demo"
+    },
+    {
+      "name": "Directed Graph",
+      "category": "Concept",
+      "description": "",
+      "status": "",
+      "tags": [
+        "definition",
+        "extracted from MIT OCW 6.042J"
+      ],
+      "credit": "",
+      "source_title": "Mathematics for Computer Science (definitions, whole book)",
+      "data_source": "demo"
+    },
+    {
+      "name": "Equivalence Relation",
+      "category": "Concept",
+      "description": "A relation is an equivalence relation if it is reflexive, symmetric, and transitive.",
+      "status": "",
+      "tags": [
+        "definition",
+        "extracted from MIT OCW 6.042J"
+      ],
+      "credit": "",
+      "source_title": "Mathematics for Computer Science (definitions, whole book)",
+      "data_source": "demo"
+    },
+    {
+      "name": "Forest",
+      "category": "Concept",
+      "description": "An acyclic graph is called a forest.",
+      "status": "",
+      "tags": [
+        "definition",
+        "extracted from MIT OCW 6.042J"
+      ],
+      "credit": "",
+      "source_title": "Mathematics for Computer Science (definitions, whole book)",
+      "data_source": "demo"
+    },
+    {
+      "name": "Graph",
+      "category": "Concept",
+      "description": "",
+      "status": "",
+      "tags": [
+        "definition",
+        "extracted from MIT OCW 6.042J"
+      ],
+      "credit": "",
+      "source_title": "Mathematics for Computer Science (definitions, whole book)",
+      "data_source": "demo"
+    },
+    {
+      "name": "Irreflexive",
+      "category": "Property",
+      "description": "A binary relation, R, on a set, A, is irreflexive iff",
+      "status": "",
+      "tags": [
+        "definition",
+        "extracted from MIT OCW 6.042J"
+      ],
+      "credit": "",
+      "source_title": "Mathematics for Computer Science (definitions, whole book)",
+      "data_source": "demo"
+    },
+    {
+      "name": "Linear Order",
+      "category": "Concept",
+      "description": "A partial order for which every two different elements are comparable is called a linear order.",
+      "status": "",
+      "tags": [
+        "definition",
+        "extracted from MIT OCW 6.042J"
+      ],
+      "credit": "",
+      "source_title": "Mathematics for Computer Science (definitions, whole book)",
+      "data_source": "demo"
+    },
+    {
+      "name": "Partial Order",
+      "category": "Concept",
+      "description": "",
+      "status": "",
+      "tags": [
+        "definition",
+        "extracted from MIT OCW 6.042J"
+      ],
+      "credit": "",
+      "source_title": "Mathematics for Computer Science (definitions, whole book)",
+      "data_source": "demo"
+    },
+    {
+      "name": "Reflexive",
+      "category": "Property",
+      "description": "A binary relation, R, on a set, A, is reflexive iff a R a for all a ∈ A.",
+      "status": "",
+      "tags": [
+        "definition",
+        "extracted from MIT OCW 6.042J"
+      ],
+      "credit": "",
+      "source_title": "Mathematics for Computer Science (definitions, whole book)",
+      "data_source": "demo"
+    },
+    {
+      "name": "Relation",
+      "category": "Concept",
+      "description": "",
+      "status": "",
+      "tags": [
+        "definition",
+        "extracted from MIT OCW 6.042J"
+      ],
+      "credit": "",
+      "source_title": "Mathematics for Computer Science (definitions, whole book)",
+      "data_source": "demo"
+    },
+    {
+      "name": "Strict Partial Order",
+      "category": "Concept",
+      "description": "A relation that is transitive and irreflexive is called a strict partial order.",
+      "status": "",
+      "tags": [
+        "definition",
+        "extracted from MIT OCW 6.042J"
+      ],
+      "credit": "",
+      "source_title": "Mathematics for Computer Science (definitions, whole book)",
+      "data_source": "demo"
+    },
+    {
+      "name": "Symmetric",
+      "category": "Property",
+      "description": "",
+      "status": "",
+      "tags": [
+        "definition",
+        "extracted from MIT OCW 6.042J"
+      ],
+      "credit": "",
+      "source_title": "Mathematics for Computer Science (definitions, whole book)",
+      "data_source": "demo"
+    },
+    {
+      "name": "Transitive",
+      "category": "Property",
+      "description": "A binary relation, R, on a set, A, is transitive iff",
+      "status": "",
+      "tags": [
+        "definition",
+        "extracted from MIT OCW 6.042J"
+      ],
+      "credit": "",
+      "source_title": "Mathematics for Computer Science (definitions, whole book)",
+      "data_source": "demo"
+    },
+    {
+      "name": "Tree",
+      "category": "Concept",
+      "description": "A connected acyclic graph is called a tree.",
+      "status": "",
+      "tags": [
+        "definition",
+        "extracted from MIT OCW 6.042J"
+      ],
+      "credit": "",
+      "source_title": "Mathematics for Computer Science (definitions, whole book)",
+      "data_source": "demo"
+    },
+    {
+      "name": "Weak Partial Order",
+      "category": "Concept",
+      "description": "A binary relation on a set is a weak partial order iff it is transitive, reflexive, and antisymmetric.",
+      "status": "",
+      "tags": [
+        "definition",
+        "extracted from MIT OCW 6.042J"
+      ],
+      "credit": "",
+      "source_title": "Mathematics for Computer Science (definitions, whole book)",
+      "data_source": "demo"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "Riemann Hypothesis",
+      "relationship": "SPECIAL_CASE_OF",
+      "target": "Generalized Riemann Hypothesis",
+      "evidence": "RH is the GRH for the Riemann zeta function (the trivial Dirichlet character).",
+      "data_source": "demo",
+      "status": "approved"
+    },
+    {
+      "source": "Riemann Hypothesis",
+      "relationship": "IMPLIES",
+      "target": "Lindelöf Hypothesis",
+      "evidence": "A classical consequence of RH.",
+      "data_source": "demo",
+      "status": "approved"
+    },
+    {
+      "source": "Mertens Conjecture",
+      "relationship": "IMPLIES",
+      "target": "Riemann Hypothesis",
+      "evidence": "Mertens would imply RH; since Mertens is false, this gives no information about RH.",
+      "data_source": "demo",
+      "status": "approved"
+    },
+    {
+      "source": "Goldbach's Conjecture",
+      "relationship": "IMPLIES",
+      "target": "Weak Goldbach Conjecture",
+      "evidence": "Given an odd n > 5, write n − 3 as a sum of two primes.",
+      "data_source": "demo",
+      "status": "approved"
+    },
+    {
+      "source": "Twin Prime Conjecture",
+      "relationship": "SPECIAL_CASE_OF",
+      "target": "Polignac's Conjecture",
+      "evidence": "Twin primes are the case k = 2.",
+      "data_source": "demo",
+      "status": "approved"
+    },
+    {
+      "source": "Twin Prime Conjecture",
+      "relationship": "IMPLIES",
+      "target": "Bounded Gaps Between Primes",
+      "evidence": "Infinitely many prime pairs with gap 2 gives H = 2.",
+      "data_source": "demo",
+      "status": "approved"
+    },
+    {
+      "source": "Modularity Theorem",
+      "relationship": "IMPLIES",
+      "target": "Fermat's Last Theorem",
+      "evidence": "Frey–Serre–Ribet: a counterexample would give a non-modular elliptic curve.",
+      "data_source": "demo",
+      "status": "approved"
+    },
+    {
+      "source": "Poincaré Conjecture",
+      "relationship": "SPECIAL_CASE_OF",
+      "target": "Geometrization Theorem",
+      "evidence": "Poincaré is the simply connected case of geometrization.",
+      "data_source": "demo",
+      "status": "approved"
+    },
+    {
+      "source": "New large value estimates for Dirichlet polynomials",
+      "relationship": "PROVES",
+      "target": "Guth–Maynard Zero-Density Estimate",
+      "evidence": "Abstract: zero density estimate N(σ,T) ≤ T^(30(1−σ)/13+o(1)).",
+      "data_source": "demo",
+      "status": "approved",
+      "layer": "stated",
+      "origin": "recent"
+    },
+    {
+      "source": "New large value estimates for Dirichlet polynomials",
+      "relationship": "PROGRESS_ON",
+      "target": "Density Hypothesis",
+      "evidence": "Lowers the zero-density exponent from Huxley's 12/5 (1972) to 30/13, as described in Cossaboom (arXiv:2609.27715). The Density Hypothesis corresponds to exponent 2.",
+      "data_source": "demo",
+      "status": "approved",
+      "layer": "stated",
+      "origin": "recent"
+    },
+    {
+      "source": "Large Value Estimates for Dirichlet Polynomials with Characters and Zero Density of Dirichlet L-Functions",
+      "relationship": "BUILDS_ON",
+      "target": "New large value estimates for Dirichlet polynomials",
+      "evidence": "Extends the Guth–Maynard large-values method to Dirichlet polynomials twisted by characters; recovers their bound when q = 1.",
+      "data_source": "demo",
+      "status": "approved",
+      "layer": "stated",
+      "origin": "recent"
+    },
+    {
+      "source": "Large Value Estimates for Dirichlet Polynomials with Characters and Zero Density of Dirichlet L-Functions",
+      "relationship": "PROVES",
+      "target": "Dirichlet L-function Zero-Density Estimate",
+      "evidence": "Abstract: exponent 7/3, improving Huxley's 12/5.",
+      "data_source": "demo",
+      "status": "approved",
+      "layer": "stated",
+      "origin": "recent"
+    },
+    {
+      "source": "Large Value Estimates for Dirichlet Polynomials with Characters and Zero Density of Dirichlet L-Functions",
+      "relationship": "PROVES",
+      "target": "Least Goldbach Number Bound",
+      "evidence": "Application: G(p,k) ≪ p^(7/6+ε) for the least Goldbach number in a residue class mod p.",
+      "data_source": "demo",
+      "status": "approved",
+      "layer": "stated",
+      "origin": "recent"
+    },
+    {
+      "source": "Zero Density Estimates for GL2 Automorphic L-Functions",
+      "relationship": "BUILDS_ON",
+      "target": "New large value estimates for Dirichlet polynomials",
+      "evidence": "The key input is an extension of the Guth–Maynard argument to coefficients with a weaker moment bound.",
+      "data_source": "demo",
+      "status": "approved",
+      "layer": "stated",
+      "origin": "recent"
+    },
+    {
+      "source": "Zero Density Estimates for GL2 Automorphic L-Functions",
+      "relationship": "PROVES",
+      "target": "GL2 Zero-Density Estimate",
+      "evidence": "Main theorem: exponent 5/2, improving the previous uniform 8/3.",
+      "data_source": "demo",
+      "status": "approved",
+      "layer": "stated",
+      "origin": "recent"
+    },
+    {
+      "source": "Theorem (1+1.9) on the Goldbach Conjecture",
+      "relationship": "PROVES",
+      "target": "Goldbach Proposition (1+1.9)",
+      "evidence": "Abstract: Proposition (1+1.9) holds unconditionally.",
+      "data_source": "demo",
+      "status": "approved",
+      "layer": "stated",
+      "origin": "recent"
+    },
+    {
+      "source": "Theorem (1+1.9) on the Goldbach Conjecture",
+      "relationship": "PROGRESS_ON",
+      "target": "Goldbach's Conjecture",
+      "evidence": "The paper places Proposition (1+1.9) between Chen's theorem (1+2) and the binary Goldbach conjecture (1+1).",
+      "data_source": "demo",
+      "status": "approved",
+      "layer": "stated",
+      "origin": "recent"
+    },
+    {
+      "source": "The exceptional set in Goldbach's problem with two Chen primes",
+      "relationship": "PROVES",
+      "target": "Two Chen Primes Theorem",
+      "evidence": "Abstract: almost all n ≡ 4 (mod 6) are a sum of two Chen primes, with a power-saving exceptional set.",
+      "data_source": "demo",
+      "status": "approved",
+      "layer": "stated",
+      "origin": "recent"
+    },
+    {
+      "source": "The exceptional set in Goldbach's problem with two Chen primes",
+      "relationship": "PROGRESS_ON",
+      "target": "Goldbach's Conjecture",
+      "evidence": "Abstract: the result is optimal barring substantial progress on the binary Goldbach or twin prime conjectures.",
+      "data_source": "demo",
+      "status": "approved",
+      "layer": "stated",
+      "origin": "recent"
+    },
+    {
+      "source": "The exceptional set in Goldbach's problem with two Chen primes",
+      "relationship": "PROGRESS_ON",
+      "target": "Twin Prime Conjecture",
+      "evidence": "Chen primes (p+2 has at most two prime factors) relax the twin prime condition; same abstract sentence as above.",
+      "data_source": "demo",
+      "status": "approved",
+      "layer": "stated",
+      "origin": "recent"
+    },
+    {
+      "source": "An intermediate conjecture between Goldbach and Dubner: every even number is the sum of a prime and a twin prime",
+      "relationship": "PROGRESS_ON",
+      "target": "Prime-plus-Twin Conjecture",
+      "evidence": "Studies the statement; proves a conditional positive-density result and verifies it for all even n ≤ 10^14.",
+      "data_source": "demo",
+      "status": "approved",
+      "layer": "stated",
+      "origin": "recent"
+    },
+    {
+      "source": "An improved algorithm for checking the Collatz conjecture for all n < 2^N",
+      "relationship": "VERIFIES",
+      "target": "Collatz Conjecture",
+      "evidence": "Computational verification algorithm for all n < 2^N; does not prove the conjecture.",
+      "data_source": "demo",
+      "status": "approved",
+      "layer": "stated",
+      "origin": "recent"
+    },
+    {
+      "source": "On the formalization of IUT: a preliminary progress report",
+      "relationship": "RELATED_TO",
+      "target": "abc Conjecture",
+      "evidence": "Formalization attempt of the inter-universal Teichmüller theory that is claimed to prove abc. abc is not formalized.",
+      "data_source": "demo",
+      "status": "approved",
+      "layer": "stated",
+      "origin": "recent"
+    },
+    {
+      "source": "LANA Project Report, July 2026",
+      "relationship": "RELATED_TO",
+      "target": "abc Conjecture",
+      "evidence": "Report on the status of understanding of that theory, with the remaining point to clarify identified.",
+      "data_source": "demo",
+      "status": "approved",
+      "layer": "stated",
+      "origin": "recent"
+    },
+    {
+      "source": "Dubner's Conjecture",
+      "relationship": "IMPLIES",
+      "target": "Prime-plus-Twin Conjecture",
+      "evidence": "Pandey (2026): Dubner's conjecture implies the statement once the finitely many even n ≤ 4208 are checked, which the paper reports done.",
+      "data_source": "demo",
+      "status": "approved",
+      "layer": "stated",
+      "origin": "recent"
+    },
+    {
+      "source": "Prime-plus-Twin Conjecture",
+      "relationship": "IMPLIES",
+      "target": "Goldbach's Conjecture",
+      "evidence": "Pandey (2026): the statement implies Goldbach (using 4 = 2 + 2).",
+      "data_source": "demo",
+      "status": "approved",
+      "layer": "stated",
+      "origin": "recent"
+    },
+    {
+      "source": "Prime-plus-Twin Conjecture",
+      "relationship": "IMPLIES",
+      "target": "Twin Prime Conjecture",
+      "evidence": "Pandey (2026), Proposition 1. Strictly, the proposition assumes the statement on a set of positive lower density.",
+      "data_source": "demo",
+      "status": "approved",
+      "layer": "stated",
+      "origin": "recent"
+    },
+    {
+      "source": "Lindelöf Hypothesis",
+      "relationship": "IMPLIES",
+      "target": "Density Hypothesis",
+      "evidence": "Ingham (1937) showed the Lindelöf Hypothesis implies the Density Hypothesis (as stated in Pintz, arXiv:2310.04544). Background result, not from the 2024–2026 papers.",
+      "data_source": "demo",
+      "status": "approved",
+      "layer": "stated",
+      "origin": "recent"
+    },
+    {
+      "source": "Least Goldbach Number Bound",
+      "relationship": "RELATED_TO",
+      "target": "Goldbach's Conjecture",
+      "evidence": "Same theme: sums of two primes, here required to lie in a given residue class mod p. A variant, not an implication.",
+      "data_source": "demo",
+      "status": "approved",
+      "layer": "stated",
+      "origin": "recent"
+    },
+    {
+      "source": "Lean proof of the Riemann Hypothesis (Alpöge, Nov 2026)",
+      "relationship": "PROVES",
+      "target": "Riemann Hypothesis",
+      "evidence": "Lean FRO and Mathlib Initiative statement (21 Nov 2026) certifies the statement and the proof of RH.",
+      "data_source": "demo",
+      "status": "approved",
+      "layer": "stated",
+      "origin": "recent"
+    },
+    {
+      "source": "Lean proof of the Riemann Hypothesis (Alpöge, Nov 2026)",
+      "relationship": "PROVES",
+      "target": "Generalized Riemann Hypothesis",
+      "evidence": "Claimed in the release note for Dirichlet L-functions. The Lean community statement names only RH, so this link is a claim, not a certified result.",
+      "data_source": "demo",
+      "status": "approved",
+      "layer": "stated",
+      "origin": "recent"
+    },
+    {
+      "source": "Formalizing Fermat's Last Theorem in Lean (Anthropic, Sep 2026)",
+      "relationship": "FORMALIZES",
+      "target": "Fermat's Last Theorem",
+      "evidence": "Anthropic announcement (4 Sep 2026): complete Lean proof.",
+      "data_source": "demo",
+      "status": "approved",
+      "layer": "stated",
+      "origin": "recent"
+    },
+    {
+      "source": "Chen's Theorem",
+      "relationship": "PROGRESS_ON",
+      "target": "Goldbach's Conjecture",
+      "evidence": "Li and Liu write that Proposition (1+2) is Chen's theorem and Proposition (1+1) is essentially binary Goldbach.",
+      "data_source": "demo",
+      "status": "approved",
+      "layer": "stated",
+      "origin": "recent"
+    },
+    {
+      "source": "Directed Acyclic Graph",
+      "target": "Directed Graph",
+      "relationship": "SPECIAL_CASE_OF",
+      "evidence": "A directed acyclic graph (DAG) is a directed graph with no cycles.",
+      "layer": "stated",
+      "data_source": "demo",
+      "status": "approved"
+    },
+    {
+      "source": "Strict Partial Order",
+      "target": "Relation",
+      "relationship": "SPECIAL_CASE_OF",
+      "evidence": "A relation that is transitive and irreflexive is called a strict partial order.",
+      "layer": "stated",
+      "data_source": "demo",
+      "status": "approved"
+    },
+    {
+      "source": "Strict Partial Order",
+      "target": "Transitive",
+      "relationship": "HAS_PROPERTY",
+      "evidence": "A relation that is transitive and irreflexive is called a strict partial order.",
+      "layer": "stated",
+      "data_source": "demo",
+      "status": "approved"
+    },
+    {
+      "source": "Strict Partial Order",
+      "target": "Irreflexive",
+      "relationship": "HAS_PROPERTY",
+      "evidence": "A relation that is transitive and irreflexive is called a strict partial order.",
+      "layer": "stated",
+      "data_source": "demo",
+      "status": "approved"
+    },
+    {
+      "source": "Weak Partial Order",
+      "target": "Binary Relation",
+      "relationship": "SPECIAL_CASE_OF",
+      "evidence": "A binary relation on a set is a weak partial order iff it is transitive, reflexive, and antisymmetric.",
+      "layer": "stated",
+      "data_source": "demo",
+      "status": "approved"
+    },
+    {
+      "source": "Weak Partial Order",
+      "target": "Transitive",
+      "relationship": "HAS_PROPERTY",
+      "evidence": "A binary relation on a set is a weak partial order iff it is transitive, reflexive, and antisymmetric.",
+      "layer": "stated",
+      "data_source": "demo",
+      "status": "approved"
+    },
+    {
+      "source": "Weak Partial Order",
+      "target": "Reflexive",
+      "relationship": "HAS_PROPERTY",
+      "evidence": "A binary relation on a set is a weak partial order iff it is transitive, reflexive, and antisymmetric.",
+      "layer": "stated",
+      "data_source": "demo",
+      "status": "approved"
+    },
+    {
+      "source": "Weak Partial Order",
+      "target": "Antisymmetric",
+      "relationship": "HAS_PROPERTY",
+      "evidence": "A binary relation on a set is a weak partial order iff it is transitive, reflexive, and antisymmetric.",
+      "layer": "stated",
+      "data_source": "demo",
+      "status": "approved"
+    },
+    {
+      "source": "Linear Order",
+      "target": "Partial Order",
+      "relationship": "SPECIAL_CASE_OF",
+      "evidence": "A partial order for which every two different elements are comparable is called a linear order.",
+      "layer": "stated",
+      "data_source": "demo",
+      "status": "approved"
+    },
+    {
+      "source": "Equivalence Relation",
+      "target": "Relation",
+      "relationship": "SPECIAL_CASE_OF",
+      "evidence": "A relation is an equivalence relation if it is reflexive, symmetric, and transitive.",
+      "layer": "stated",
+      "data_source": "demo",
+      "status": "approved"
+    },
+    {
+      "source": "Equivalence Relation",
+      "target": "Reflexive",
+      "relationship": "HAS_PROPERTY",
+      "evidence": "A relation is an equivalence relation if it is reflexive, symmetric, and transitive.",
+      "layer": "stated",
+      "data_source": "demo",
+      "status": "approved"
+    },
+    {
+      "source": "Equivalence Relation",
+      "target": "Symmetric",
+      "relationship": "HAS_PROPERTY",
+      "evidence": "A relation is an equivalence relation if it is reflexive, symmetric, and transitive.",
+      "layer": "stated",
+      "data_source": "demo",
+      "status": "approved"
+    },
+    {
+      "source": "Equivalence Relation",
+      "target": "Transitive",
+      "relationship": "HAS_PROPERTY",
+      "evidence": "A relation is an equivalence relation if it is reflexive, symmetric, and transitive.",
+      "layer": "stated",
+      "data_source": "demo",
+      "status": "approved"
+    },
+    {
+      "source": "Forest",
+      "target": "Graph",
+      "relationship": "SPECIAL_CASE_OF",
+      "evidence": "An acyclic graph is called a forest.",
+      "layer": "stated",
+      "data_source": "demo",
+      "status": "approved"
+    },
+    {
+      "source": "Forest",
+      "target": "Acyclic",
+      "relationship": "HAS_PROPERTY",
+      "evidence": "An acyclic graph is called a forest.",
+      "layer": "stated",
+      "data_source": "demo",
+      "status": "approved"
+    },
+    {
+      "source": "Tree",
+      "target": "Graph",
+      "relationship": "SPECIAL_CASE_OF",
+      "evidence": "A connected acyclic graph is called a tree.",
+      "layer": "stated",
+      "data_source": "demo",
+      "status": "approved"
+    },
+    {
+      "source": "Tree",
+      "target": "Connected",
+      "relationship": "HAS_PROPERTY",
+      "evidence": "A connected acyclic graph is called a tree.",
+      "layer": "stated",
+      "data_source": "demo",
+      "status": "approved"
+    },
+    {
+      "source": "Tree",
+      "target": "Acyclic",
+      "relationship": "HAS_PROPERTY",
+      "evidence": "A connected acyclic graph is called a tree.",
+      "layer": "stated",
+      "data_source": "demo",
+      "status": "approved"
+    },
+    {
+      "source": "Directed Acyclic Graph",
+      "target": "Graph",
+      "relationship": "SPECIAL_CASE_OF",
+      "evidence": "“directed acyclic graph” ends with “graph”",
+      "layer": "lexical",
+      "data_source": "demo",
+      "status": "approved"
+    },
+    {
+      "source": "Strict Partial Order",
+      "target": "Partial Order",
+      "relationship": "SPECIAL_CASE_OF",
+      "evidence": "“strict partial order” ends with “partial order”",
+      "layer": "lexical",
+      "data_source": "demo",
+      "status": "approved"
+    },
+    {
+      "source": "Weak Partial Order",
+      "target": "Partial Order",
+      "relationship": "SPECIAL_CASE_OF",
+      "evidence": "“weak partial order” ends with “partial order”",
+      "layer": "lexical",
+      "data_source": "demo",
+      "status": "approved"
+    },
+    {
+      "source": "Directed Graph",
+      "target": "Graph",
+      "relationship": "SPECIAL_CASE_OF",
+      "evidence": "“directed graph” ends with “graph”",
+      "layer": "lexical",
+      "data_source": "demo",
+      "status": "approved"
+    },
+    {
+      "source": "Binary Relation",
+      "target": "Relation",
+      "relationship": "SPECIAL_CASE_OF",
+      "evidence": "“binary relation” ends with “relation”",
+      "layer": "lexical",
+      "data_source": "demo",
+      "status": "approved"
+    },
+    {
+      "source": "Weak Partial Order",
+      "target": "Relation",
+      "relationship": "SPECIAL_CASE_OF",
+      "evidence": "Chain: weak partial order → binary relation → relation (each step is a kind of the next)",
+      "layer": "inferred",
+      "data_source": "demo",
+      "status": "approved"
+    },
+    {
+      "source": "Tree",
+      "target": "Forest",
+      "relationship": "SPECIAL_CASE_OF",
+      "evidence": "“tree” has every property of “forest” (acyclic) plus connected, and both are kinds of graph.",
+      "layer": "inferred",
+      "data_source": "demo",
+      "status": "approved"
+    },
+    {
+      "source": "Equivalence Relation",
+      "target": "Weak Partial Order",
+      "relationship": "SHARES_PROPERTIES_WITH",
+      "evidence": "Both are defined as having reflexive, transitive. A concept with exactly these properties is not named in the text; each of “equivalence relation” and “weak partial order” is a special case of it.",
+      "layer": "inferred",
+      "data_source": "demo",
+      "status": "approved"
+    },
+    {
+      "source": "Partial Order",
+      "target": "Transitive",
+      "relationship": "HAS_PROPERTY",
+      "evidence": "Every known kind of “partial order” (strict partial order, weak partial order) is defined as transitive, so “partial order” is transitive.",
+      "layer": "inferred",
+      "data_source": "demo",
+      "status": "approved"
+    },
+    {
+      "source": "Linear Order",
+      "target": "Transitive",
+      "relationship": "HAS_PROPERTY",
+      "evidence": "“linear order” is a kind of “partial order”, and “partial order” is transitive (see above).",
+      "layer": "inferred",
+      "data_source": "demo",
+      "status": "approved"
+    },
+    {
+      "source": "Dubner's Conjecture",
+      "target": "Goldbach's Conjecture",
+      "relationship": "IMPLIES",
+      "layer": "inferred",
+      "data_source": "demo",
+      "status": "approved",
+      "origin": "recent",
+      "evidence": "Derived by chaining: Dubner's Conjecture ⇒ Prime-plus-Twin Conjecture ⇒ Goldbach's Conjecture. Dubner's Conjecture ⇒ Prime-plus-Twin Conjecture: Pandey (2026): Dubner's conjecture implies the statement once the finitely many even n ≤ 4208 are checked, which the paper reports done.; Prime-plus-Twin Conjecture ⇒ Goldbach's Conjecture: Pandey (2026): the statement implies Goldbach (using 4 = 2 + 2)."
+    },
+    {
+      "source": "Dubner's Conjecture",
+      "target": "Twin Prime Conjecture",
+      "relationship": "IMPLIES",
+      "layer": "inferred",
+      "data_source": "demo",
+      "status": "approved",
+      "origin": "recent",
+      "evidence": "Derived by chaining: Dubner's Conjecture ⇒ Prime-plus-Twin Conjecture ⇒ Twin Prime Conjecture. Dubner's Conjecture ⇒ Prime-plus-Twin Conjecture: Pandey (2026): Dubner's conjecture implies the statement once the finitely many even n ≤ 4208 are checked, which the paper reports done.; Prime-plus-Twin Conjecture ⇒ Twin Prime Conjecture: Pandey (2026), Proposition 1. Strictly, the proposition assumes the statement on a set of positive lower density."
+    },
+    {
+      "source": "Dubner's Conjecture",
+      "target": "Weak Goldbach Conjecture",
+      "relationship": "IMPLIES",
+      "layer": "inferred",
+      "data_source": "demo",
+      "status": "approved",
+      "origin": "recent",
+      "evidence": "Derived by chaining: Dubner's Conjecture ⇒ Prime-plus-Twin Conjecture ⇒ Goldbach's Conjecture ⇒ Weak Goldbach Conjecture. Dubner's Conjecture ⇒ Prime-plus-Twin Conjecture: Pandey (2026): Dubner's conjecture implies the statement once the finitely many even n ≤ 4208 are checked, which the paper reports done.; Prime-plus-Twin Conjecture ⇒ Goldbach's Conjecture: Pandey (2026): the statement implies Goldbach (using 4 = 2 + 2).; Goldbach's Conjecture ⇒ Weak Goldbach Conjecture: Given an odd n > 5, write n − 3 as a sum of two primes."
+    },
+    {
+      "source": "Dubner's Conjecture",
+      "target": "Bounded Gaps Between Primes",
+      "relationship": "IMPLIES",
+      "layer": "inferred",
+      "data_source": "demo",
+      "status": "approved",
+      "origin": "recent",
+      "evidence": "Derived by chaining: Dubner's Conjecture ⇒ Prime-plus-Twin Conjecture ⇒ Twin Prime Conjecture ⇒ Bounded Gaps Between Primes. Dubner's Conjecture ⇒ Prime-plus-Twin Conjecture: Pandey (2026): Dubner's conjecture implies the statement once the finitely many even n ≤ 4208 are checked, which the paper reports done.; Prime-plus-Twin Conjecture ⇒ Twin Prime Conjecture: Pandey (2026), Proposition 1. Strictly, the proposition assumes the statement on a set of positive lower density.; Twin Prime Conjecture ⇒ Bounded Gaps Between Primes: Infinitely many prime pairs with gap 2 gives H = 2."
+    },
+    {
+      "source": "Generalized Riemann Hypothesis",
+      "target": "Lindelöf Hypothesis",
+      "relationship": "IMPLIES",
+      "layer": "inferred",
+      "data_source": "demo",
+      "status": "approved",
+      "origin": "",
+      "evidence": "Derived by chaining: Generalized Riemann Hypothesis ⇒ Riemann Hypothesis ⇒ Lindelöf Hypothesis. Generalized Riemann Hypothesis ⇒ Riemann Hypothesis: RH is the GRH for the Riemann zeta function (the trivial Dirichlet character).; Riemann Hypothesis ⇒ Lindelöf Hypothesis: A classical consequence of RH."
+    },
+    {
+      "source": "Generalized Riemann Hypothesis",
+      "target": "Density Hypothesis",
+      "relationship": "IMPLIES",
+      "layer": "inferred",
+      "data_source": "demo",
+      "status": "approved",
+      "origin": "recent",
+      "evidence": "Derived by chaining: Generalized Riemann Hypothesis ⇒ Riemann Hypothesis ⇒ Lindelöf Hypothesis ⇒ Density Hypothesis. Generalized Riemann Hypothesis ⇒ Riemann Hypothesis: RH is the GRH for the Riemann zeta function (the trivial Dirichlet character).; Riemann Hypothesis ⇒ Lindelöf Hypothesis: A classical consequence of RH.; Lindelöf Hypothesis ⇒ Density Hypothesis: Ingham (1937) showed the Lindelöf Hypothesis implies the Density Hypothesis (as stated in Pintz, arXiv:2310.04544). Background result, not from the 2024–2026 papers."
+    },
+    {
+      "source": "Mertens Conjecture",
+      "target": "Lindelöf Hypothesis",
+      "relationship": "IMPLIES",
+      "layer": "inferred",
+      "data_source": "demo",
+      "status": "approved",
+      "origin": "",
+      "evidence": "Derived by chaining: Mertens Conjecture ⇒ Riemann Hypothesis ⇒ Lindelöf Hypothesis. Mertens Conjecture ⇒ Riemann Hypothesis: Mertens would imply RH; since Mertens is false, this gives no information about RH.; Riemann Hypothesis ⇒ Lindelöf Hypothesis: A classical consequence of RH."
+    },
+    {
+      "source": "Mertens Conjecture",
+      "target": "Density Hypothesis",
+      "relationship": "IMPLIES",
+      "layer": "inferred",
+      "data_source": "demo",
+      "status": "approved",
+      "origin": "recent",
+      "evidence": "Derived by chaining: Mertens Conjecture ⇒ Riemann Hypothesis ⇒ Lindelöf Hypothesis ⇒ Density Hypothesis. Mertens Conjecture ⇒ Riemann Hypothesis: Mertens would imply RH; since Mertens is false, this gives no information about RH.; Riemann Hypothesis ⇒ Lindelöf Hypothesis: A classical consequence of RH.; Lindelöf Hypothesis ⇒ Density Hypothesis: Ingham (1937) showed the Lindelöf Hypothesis implies the Density Hypothesis (as stated in Pintz, arXiv:2310.04544). Background result, not from the 2024–2026 papers."
+    },
+    {
+      "source": "Polignac's Conjecture",
+      "target": "Bounded Gaps Between Primes",
+      "relationship": "IMPLIES",
+      "layer": "inferred",
+      "data_source": "demo",
+      "status": "approved",
+      "origin": "",
+      "evidence": "Derived by chaining: Polignac's Conjecture ⇒ Twin Prime Conjecture ⇒ Bounded Gaps Between Primes. Polignac's Conjecture ⇒ Twin Prime Conjecture: Twin primes are the case k = 2.; Twin Prime Conjecture ⇒ Bounded Gaps Between Primes: Infinitely many prime pairs with gap 2 gives H = 2."
+    },
+    {
+      "source": "Prime-plus-Twin Conjecture",
+      "target": "Weak Goldbach Conjecture",
+      "relationship": "IMPLIES",
+      "layer": "inferred",
+      "data_source": "demo",
+      "status": "approved",
+      "origin": "recent",
+      "evidence": "Derived by chaining: Prime-plus-Twin Conjecture ⇒ Goldbach's Conjecture ⇒ Weak Goldbach Conjecture. Prime-plus-Twin Conjecture ⇒ Goldbach's Conjecture: Pandey (2026): the statement implies Goldbach (using 4 = 2 + 2).; Goldbach's Conjecture ⇒ Weak Goldbach Conjecture: Given an odd n > 5, write n − 3 as a sum of two primes."
+    },
+    {
+      "source": "Prime-plus-Twin Conjecture",
+      "target": "Bounded Gaps Between Primes",
+      "relationship": "IMPLIES",
+      "layer": "inferred",
+      "data_source": "demo",
+      "status": "approved",
+      "origin": "recent",
+      "evidence": "Derived by chaining: Prime-plus-Twin Conjecture ⇒ Twin Prime Conjecture ⇒ Bounded Gaps Between Primes. Prime-plus-Twin Conjecture ⇒ Twin Prime Conjecture: Pandey (2026), Proposition 1. Strictly, the proposition assumes the statement on a set of positive lower density.; Twin Prime Conjecture ⇒ Bounded Gaps Between Primes: Infinitely many prime pairs with gap 2 gives H = 2."
+    },
+    {
+      "source": "Riemann Hypothesis",
+      "target": "Density Hypothesis",
+      "relationship": "IMPLIES",
+      "layer": "inferred",
+      "data_source": "demo",
+      "status": "approved",
+      "origin": "recent",
+      "evidence": "Derived by chaining: Riemann Hypothesis ⇒ Lindelöf Hypothesis ⇒ Density Hypothesis. Riemann Hypothesis ⇒ Lindelöf Hypothesis: A classical consequence of RH.; Lindelöf Hypothesis ⇒ Density Hypothesis: Ingham (1937) showed the Lindelöf Hypothesis implies the Density Hypothesis (as stated in Pintz, arXiv:2310.04544). Background result, not from the 2024–2026 papers."
+    }
+  ],
+  "ladders": [
+    {
+      "name": "Zero-density exponent for the Riemann zeta function",
+      "target": "Density Hypothesis",
+      "target_value": 2.0,
+      "meaning": "smaller is better: N(σ,T) ≤ T^(c(1−σ)); the Density Hypothesis is c = 2",
+      "points": [
+        {
+          "entity": "Huxley Zero-Density Estimate",
+          "value": 2.4,
+          "label": "12/5",
+          "year": 1972
+        },
+        {
+          "entity": "Guth–Maynard Zero-Density Estimate",
+          "value": 2.3076923076923075,
+          "label": "30/13",
+          "year": 2024
+        }
+      ]
+    },
+    {
+      "name": "Goldbach: sum of a prime and r·q with r ≤ q^(a−1)",
+      "target": "Goldbach's Conjecture",
+      "target_value": 1.0,
+      "meaning": "smaller a is better: a = 2 is Chen's theorem, a = 1 is the binary Goldbach conjecture",
+      "points": [
+        {
+          "entity": "Chen's Theorem",
+          "value": 2.0,
+          "label": "a = 2",
+          "year": 1973
+        },
+        {
+          "entity": "Goldbach Proposition (1+1.9)",
+          "value": 1.9,
+          "label": "a = 1.9",
+          "year": 2026
+        }
+      ]
+    }
+  ]
+}

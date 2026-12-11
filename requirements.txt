@@ -1,0 +1,8 @@
+# Core, lightweight dependencies for the public MVP (Python 3.11).
+streamlit>=1.50,<2.0
+PyMuPDF>=1.24,<2.0
+beautifulsoup4>=4.12,<5.0
+networkx>=3.2,<4.0
+pandas>=2.2,<3.0
+numpy>=1.26,<2.0
+scipy>=1.11,<2.0

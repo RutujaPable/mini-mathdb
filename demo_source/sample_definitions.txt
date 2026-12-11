@@ -1,0 +1,17 @@
+Excerpt of definitions from: Eric Lehman, F. Thomson Leighton, and Albert R. Meyer, Mathematics for Computer Science, MIT OpenCourseWare 6.042J, Spring 2015. CC BY-NC-SA 3.0 (see https://ocw.mit.edu/pages/privacy-and-terms-of-use/).
+
+A binary relation, R, on a set, A, is reflexive iff a R a for all a ∈ A.
+
+A relation that is transitive and irreflexive is called a strict partial order.
+
+A binary relation on a set is a weak partial order iff it is transitive, reflexive, and antisymmetric.
+
+A partial order for which every two different elements are comparable is called a linear order.
+
+A relation is an equivalence relation if it is reflexive, symmetric, and transitive.
+
+A directed acyclic graph (DAG) is a directed graph with no cycles.
+
+An acyclic graph is called a forest.
+
+A connected acyclic graph is called a tree.

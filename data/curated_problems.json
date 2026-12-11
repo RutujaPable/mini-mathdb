@@ -1,0 +1,374 @@
+{
+  "entities": [
+    {
+      "name": "Riemann Hypothesis",
+      "category": "Conjecture",
+      "description": "Every non-trivial zero of the Riemann zeta function $\\zeta(s)$ has real part $\\tfrac12$.",
+      "status": "verified",
+      "tags": [
+        "number theory",
+        "Millennium Prize",
+        "analytic number theory"
+      ],
+      "credit": "Riemann, 1859. A Lean proof by Levent Alpöge was released on 20 Nov 2026 and certified by the Lean FRO and Mathlib Initiative on 21 Nov 2026. Human refereeing of the argument is not complete, so this is recorded as machine-verified, not as settled",
+      "data_source": "demo",
+      "source_title": "Curated demo set",
+      "lean": "complete",
+      "lean_note": "Mathlib's RiemannHypothesis statement; about 17 million lines; certified 21 Nov 2026 (Lean community blog)"
+    },
+    {
+      "name": "Generalized Riemann Hypothesis",
+      "category": "Conjecture",
+      "description": "For every Dirichlet $L$-function $L(s,\\chi)$, every non-trivial zero has real part $\\tfrac12$.",
+      "status": "reported",
+      "tags": [
+        "number theory",
+        "analytic number theory"
+      ],
+      "credit": "The Alpöge note (Nov 2026) also claims GRH for Dirichlet L-functions. The Lean community statement names only RH, so treat as reported",
+      "data_source": "demo",
+      "source_title": "Curated demo set"
+    },
+    {
+      "name": "Lindelöf Hypothesis",
+      "category": "Conjecture",
+      "description": "For every $\\varepsilon>0$, $\\zeta\\!\\left(\\tfrac12+it\\right)=O\\!\\left(t^{\\varepsilon}\\right)$ as $t\\to\\infty$.",
+      "status": "open",
+      "tags": [
+        "number theory",
+        "analytic number theory"
+      ],
+      "credit": "Lindelöf, 1908. Follows from RH (classical)",
+      "data_source": "demo",
+      "source_title": "Curated demo set"
+    },
+    {
+      "name": "Mertens Conjecture",
+      "category": "Conjecture",
+      "description": "For every integer $n>1$, the Mertens function $M(n)=\\sum_{k\\le n}\\mu(k)$ satisfies $|M(n)|<\\sqrt{n}$.",
+      "status": "disproved",
+      "tags": [
+        "number theory",
+        "analytic number theory"
+      ],
+      "credit": "Disproved by Odlyzko and te Riele, 1985",
+      "data_source": "demo",
+      "source_title": "Curated demo set"
+    },
+    {
+      "name": "Prime Number Theorem",
+      "category": "Theorem",
+      "description": "The prime-counting function $\\pi(x)$ satisfies $\\pi(x)\\sim \\dfrac{x}{\\ln x}$ as $x\\to\\infty$.",
+      "status": "solved",
+      "tags": [
+        "number theory",
+        "primes"
+      ],
+      "credit": "Hadamard and de la Vallée Poussin, 1896",
+      "data_source": "demo",
+      "source_title": "Curated demo set",
+      "lean": "in progress",
+      "lean_note": "Lean 4 'PrimeNumberTheoremAnd' project, Kontorovich and Tao"
+    },
+    {
+      "name": "Goldbach's Conjecture",
+      "category": "Conjecture",
+      "description": "Every even integer $n>2$ is the sum of two primes.",
+      "status": "progress",
+      "tags": [
+        "number theory",
+        "primes",
+        "additive number theory"
+      ],
+      "credit": "Goldbach, 1742; Progress: Chen (1973) showed every sufficiently large even number is a prime plus a product of at most two primes",
+      "data_source": "demo",
+      "source_title": "Curated demo set"
+    },
+    {
+      "name": "Weak Goldbach Conjecture",
+      "category": "Theorem",
+      "description": "Every odd integer $n>5$ is the sum of three primes.",
+      "status": "solved",
+      "tags": [
+        "number theory",
+        "primes",
+        "additive number theory"
+      ],
+      "credit": "Helfgott, 2013",
+      "data_source": "demo",
+      "source_title": "Curated demo set"
+    },
+    {
+      "name": "Twin Prime Conjecture",
+      "category": "Conjecture",
+      "description": "There are infinitely many primes $p$ such that $p+2$ is also prime.",
+      "status": "progress",
+      "tags": [
+        "number theory",
+        "primes"
+      ],
+      "credit": "Progress: Zhang, Maynard and Tao (2013) proved infinitely many prime pairs with bounded gap",
+      "data_source": "demo",
+      "source_title": "Curated demo set"
+    },
+    {
+      "name": "Polignac's Conjecture",
+      "category": "Conjecture",
+      "description": "For every even integer $k\\ge 2$, there are infinitely many $n$ with $p_{n+1}-p_n=k$, where $p_n$ is the $n$-th prime.",
+      "status": "open",
+      "tags": [
+        "number theory",
+        "primes"
+      ],
+      "credit": "de Polignac, 1849",
+      "data_source": "demo",
+      "source_title": "Curated demo set"
+    },
+    {
+      "name": "Bounded Gaps Between Primes",
+      "category": "Theorem",
+      "description": "There is a constant $H$ such that $p_{n+1}-p_n\\le H$ for infinitely many $n$, where $p_n$ is the $n$-th prime.",
+      "status": "solved",
+      "tags": [
+        "number theory",
+        "primes",
+        "sieve methods"
+      ],
+      "credit": "Zhang, 2013; Maynard and Tao, 2013; Polymath8b gives H = 246",
+      "data_source": "demo",
+      "source_title": "Curated demo set"
+    },
+    {
+      "name": "Collatz Conjecture",
+      "category": "Conjecture",
+      "description": "Let $T(n)=n/2$ if $n$ is even and $T(n)=3n+1$ if $n$ is odd. For every positive integer $n$, repeatedly applying $T$ eventually reaches $1$.",
+      "status": "progress",
+      "tags": [
+        "number theory",
+        "dynamical systems",
+        "named problem"
+      ],
+      "credit": "Collatz, 1937; Progress: Tao (2019) showed almost all orbits attain almost bounded values",
+      "data_source": "demo",
+      "source_title": "Curated demo set"
+    },
+    {
+      "name": "Fermat's Last Theorem",
+      "category": "Theorem",
+      "description": "For every integer $n>2$ there are no positive integers $a,b,c$ with $a^{n}+b^{n}=c^{n}$.",
+      "status": "solved",
+      "tags": [
+        "number theory",
+        "Diophantine equations",
+        "named problem"
+      ],
+      "credit": "Wiles, 1995 (with Taylor)",
+      "data_source": "demo",
+      "source_title": "Curated demo set",
+      "lean": "complete",
+      "lean_note": "Written by Claude in Lean 4 over 11 days, announced by Anthropic on 4 Sep 2026; verified by Lean's kernel, no assumptions beyond the standard axioms (per the announcement)"
+    },
+    {
+      "name": "Modularity Theorem",
+      "category": "Theorem",
+      "description": "Every elliptic curve over $\\mathbb{Q}$ is modular.",
+      "status": "solved",
+      "tags": [
+        "number theory",
+        "elliptic curves",
+        "modular forms"
+      ],
+      "credit": "Wiles; Breuil, Conrad, Diamond and Taylor, 2001",
+      "data_source": "demo",
+      "source_title": "Curated demo set"
+    },
+    {
+      "name": "abc Conjecture",
+      "category": "Conjecture",
+      "description": "For every $\\varepsilon>0$ there are only finitely many coprime positive integers $a,b,c$ with $a+b=c$ and $c>\\operatorname{rad}(abc)^{1+\\varepsilon}$.",
+      "status": "open",
+      "tags": [
+        "number theory",
+        "Diophantine equations",
+        "claimed proof disputed"
+      ],
+      "credit": "Masser and Oesterlé, 1985; a claimed proof by Mochizuki (2012) is not widely accepted",
+      "data_source": "demo",
+      "source_title": "Curated demo set"
+    },
+    {
+      "name": "Poincaré Conjecture",
+      "category": "Theorem",
+      "description": "Every simply connected, closed 3-manifold is homeomorphic to the 3-sphere $S^3$.",
+      "status": "solved",
+      "tags": [
+        "topology",
+        "Millennium Prize",
+        "3-manifolds"
+      ],
+      "credit": "Perelman, 2002–2003",
+      "data_source": "demo",
+      "source_title": "Curated demo set"
+    },
+    {
+      "name": "Geometrization Theorem",
+      "category": "Theorem",
+      "description": "Every closed orientable 3-manifold can be cut along spheres and tori into pieces that each carry one of eight model geometries.",
+      "status": "solved",
+      "tags": [
+        "topology",
+        "3-manifolds"
+      ],
+      "credit": "Conjectured by Thurston; proved by Perelman",
+      "data_source": "demo",
+      "source_title": "Curated demo set"
+    },
+    {
+      "name": "Four Color Theorem",
+      "category": "Theorem",
+      "description": "Every planar graph can be properly colored with at most four colors.",
+      "status": "solved",
+      "tags": [
+        "graph theory",
+        "combinatorics",
+        "computer-assisted proof"
+      ],
+      "credit": "Appel and Haken, 1976",
+      "data_source": "demo",
+      "source_title": "Curated demo set"
+    },
+    {
+      "name": "P versus NP",
+      "category": "Conjecture",
+      "description": "Can every decision problem whose solutions can be verified in polynomial time also be solved in polynomial time? That is, is $\\mathrm{P}=\\mathrm{NP}$?",
+      "status": "open",
+      "tags": [
+        "complexity theory",
+        "Millennium Prize"
+      ],
+      "credit": "Cook, 1971; Levin, 1973",
+      "data_source": "demo",
+      "source_title": "Curated demo set"
+    },
+    {
+      "name": "Navier–Stokes Existence and Smoothness",
+      "category": "Conjecture",
+      "description": "In $\\mathbb{R}^3$, smooth initial data with finite energy give smooth, globally defined solutions of the Navier–Stokes equations, or a counterexample exists.",
+      "status": "open",
+      "tags": [
+        "PDE",
+        "Millennium Prize",
+        "fluid dynamics"
+      ],
+      "credit": "",
+      "data_source": "demo",
+      "source_title": "Curated demo set"
+    },
+    {
+      "name": "Birch and Swinnerton-Dyer Conjecture",
+      "category": "Conjecture",
+      "description": "The rank of an elliptic curve $E/\\mathbb{Q}$ equals the order of vanishing of its $L$-function $L(E,s)$ at $s=1$.",
+      "status": "open",
+      "tags": [
+        "number theory",
+        "elliptic curves",
+        "Millennium Prize"
+      ],
+      "credit": "Birch and Swinnerton-Dyer, 1960s",
+      "data_source": "demo",
+      "source_title": "Curated demo set"
+    },
+    {
+      "name": "Hodge Conjecture",
+      "category": "Conjecture",
+      "description": "On a smooth complex projective variety, every Hodge class is a rational linear combination of classes of algebraic cycles.",
+      "status": "open",
+      "tags": [
+        "algebraic geometry",
+        "Millennium Prize"
+      ],
+      "credit": "Hodge, 1950",
+      "data_source": "demo",
+      "source_title": "Curated demo set"
+    },
+    {
+      "name": "Yang–Mills Existence and Mass Gap",
+      "category": "Conjecture",
+      "description": "Quantum Yang–Mills theory exists on $\\mathbb{R}^4$ for any compact simple gauge group $G$ and has a positive mass gap.",
+      "status": "open",
+      "tags": [
+        "mathematical physics",
+        "Millennium Prize"
+      ],
+      "credit": "",
+      "data_source": "demo",
+      "source_title": "Curated demo set"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "Riemann Hypothesis",
+      "relationship": "SPECIAL_CASE_OF",
+      "target": "Generalized Riemann Hypothesis",
+      "evidence": "RH is the GRH for the Riemann zeta function (the trivial Dirichlet character).",
+      "data_source": "demo",
+      "status": "approved"
+    },
+    {
+      "source": "Riemann Hypothesis",
+      "relationship": "IMPLIES",
+      "target": "Lindelöf Hypothesis",
+      "evidence": "A classical consequence of RH.",
+      "data_source": "demo",
+      "status": "approved"
+    },
+    {
+      "source": "Mertens Conjecture",
+      "relationship": "IMPLIES",
+      "target": "Riemann Hypothesis",
+      "evidence": "Mertens would imply RH; since Mertens is false, this gives no information about RH.",
+      "data_source": "demo",
+      "status": "approved"
+    },
+    {
+      "source": "Goldbach's Conjecture",
+      "relationship": "IMPLIES",
+      "target": "Weak Goldbach Conjecture",
+      "evidence": "Given an odd n > 5, write n − 3 as a sum of two primes.",
+      "data_source": "demo",
+      "status": "approved"
+    },
+    {
+      "source": "Twin Prime Conjecture",
+      "relationship": "SPECIAL_CASE_OF",
+      "target": "Polignac's Conjecture",
+      "evidence": "Twin primes are the case k = 2.",
+      "data_source": "demo",
+      "status": "approved"
+    },
+    {
+      "source": "Twin Prime Conjecture",
+      "relationship": "IMPLIES",
+      "target": "Bounded Gaps Between Primes",
+      "evidence": "Infinitely many prime pairs with gap 2 gives H = 2.",
+      "data_source": "demo",
+      "status": "approved"
+    },
+    {
+      "source": "Modularity Theorem",
+      "relationship": "IMPLIES",
+      "target": "Fermat's Last Theorem",
+      "evidence": "Frey–Serre–Ribet: a counterexample would give a non-modular elliptic curve.",
+      "data_source": "demo",
+      "status": "approved"
+    },
+    {
+      "source": "Poincaré Conjecture",
+      "relationship": "SPECIAL_CASE_OF",
+      "target": "Geometrization Theorem",
+      "evidence": "Poincaré is the simply connected case of geometrization.",
+      "data_source": "demo",
+      "status": "approved"
+    }
+  ]
+}

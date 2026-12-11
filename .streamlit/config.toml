@@ -1,0 +1,11 @@
+[server]
+headless = true
+maxUploadSize = 5
+enableStaticServing = true
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#2563EB"

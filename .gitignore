@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Secrets and local configuration
+.streamlit/secrets.toml
+.env
+
+# Uploaded or downloaded source documents / model caches
+*.pdf
+*.html
+*.htm
+huggingface_cache/
+.cache/
+
+# Local outputs
+*.json
+!data/*.json
+*.log
+.DS_Store
